@@ -1,0 +1,5 @@
+# GitHub Pages skips folders that start with an underscore, so _admin and
+# _content never end up on the live site. These files are skipped too.
+exclude:
+  - readme.md
+  - start-admin.cmd
